@@ -1,0 +1,45 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "src": "src/pages/Index.tsx"
+    }
+  ],
+  "components": [
+    {
+      "name": "Badge",
+      "src": "src/components/Badge.tsx",
+      "route": "/preview/badge"
+    },
+    {
+      "name": "EventCard",
+      "src": "src/components/EventCard.tsx",
+      "route": "/preview/event-card"
+    },
+    {
+      "name": "Navbar",
+      "src": "src/components/Navbar.tsx",
+      "route": "/preview/navbar"
+    },
+    {
+      "name": "ProposalModal",
+      "src": "src/components/ProposalModal.tsx",
+      "route": "/preview/proposal-modal"
+    },
+    {
+      "name": "RegistrationModal",
+      "src": "src/components/RegistrationModal.tsx",
+      "route": "/preview/registration-modal"
+    },
+    {
+      "name": "Sidebar",
+      "src": "src/components/Sidebar.tsx",
+      "route": "/preview/sidebar"
+    },
+    {
+      "name": "StatsCard",
+      "src": "src/components/StatsCard.tsx",
+      "route": "/preview/stats-card"
+    }
+  ]
+}
